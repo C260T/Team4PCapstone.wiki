@@ -21,12 +21,12 @@ Group members : Alexander Mykitschak,  Christopher Townsend, and Amandeep Kaur -
 **Dec 6 - 14**
 
 ## Assignments and specific dates:
-* Project Charter: September 17
-* Project Plan: September 24
-* Business Concept Draft: October 1
-* Requirements Draft: October 8
-* Design Draft-in October 15
-* Requirements Final: October 22
-* Report: December 10
-* Presentation Slides: December 10
-* Presentation: December 14
+* Project Charter: **September 17**
+* Project Plan: **September 24**
+* Business Concept Draft: **October 1**
+* Requirements Draft: **October 8**
+* Design Draft-in: **October 15**
+* Requirements Final: **October 22**
+* Report: **December 10**
+* Presentation Slides: **December 10**
+* Presentation: **December 14**
