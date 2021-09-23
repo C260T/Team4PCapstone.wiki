@@ -1,7 +1,11 @@
 # Welcome to the Team4PCapstone wiki!
 
 This is where we will put our project plan outline for the web site we are building. This is the placeholder that will be soon our milestones, deadlines, and roles per assignment.
-	* 1	Group members : Alexander Mykitschak,  Christopher Townsend, and Amandeep Kaur - our roles in the group are intended to change but break down as follows• Writing: Chris & Alex 
+## Group members ##
+* Alexander Mykitschak
+* Christopher Townsend
+* Amandeep Kaur
+our roles in the group are intended to change but break down as follows• Writing: Chris & Alex 
 	* 2	• Developer: Chris, Alex, Aman 
 	* 3	• Design: Aman, Alex, Chris 
 	* 4	• Project Manager: Chris, Alex
