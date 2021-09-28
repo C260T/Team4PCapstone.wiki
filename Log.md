@@ -1,5 +1,7 @@
 ## Meeting 1: 14 Sep. 2021:
 * Alex, Amandeep and Christopher met at 11:15 am on Zoom to kick start the project. We talked briefly about experiences on other projects and had mostly positive things to say. We didn't have many ideas for a web site yet but Alex suggested a music store site with a blog component. Looking at assignment 1, we just went through it as a group, making suggestions and edits as we went. Christopher wrote down the results and formatted the document. Alex and Amandeep did not have concrete structures to recommend for ongoing project management documentation so Christopher suggested we use GitHub. We will need to have a meeting to get everyone used to this resource. Christopher submitted the assignment after everyone signed off on their contributions. We ended the meeting at 12:30. We will coordinate via WhatsApp our next meeting to get this wiki set up and running for everyone.
 
-## Meeting 2: 23 Sep. 2021:
-• Alex, Amandeep and Christopher 
+## Meeting 2: 22 Sep. 2021:
+• Alex, Amandeep and Christopher met at 10 am to begin the project plan. We discussed and approved the idea of using a template from Christopher's previous project. We were able to complete most of the content of the plan but did not have a chance to format it. It was not ready to pass in after an hour but we had to end the meeting.
+
+## Meeting 3: 23
