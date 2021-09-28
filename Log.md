@@ -4,4 +4,4 @@
 ## Meeting 2: 22 Sep. 2021:
 • Alex, Amandeep and Christopher met at 10 am to begin the project plan. We discussed and approved the idea of using a template from Christopher's previous project. We were able to complete most of the content of the plan but did not have a chance to format it. It was not ready to pass in after an hour but we had to end the meeting.
 
-## Meeting 3: 23
+## Meeting 3: 23 Sep. 2021
