@@ -5,6 +5,6 @@
 • Alex, Amandeep and Christopher met at 10 am to begin the project plan. We discussed and approved the idea of using a template from Christopher's previous project. We were able to complete most of the content of the plan but did not have a chance to format it. It was not ready to pass in after an hour but we had to end the meeting.
 
 ## Meeting 3: 30 Sep. 2021
-• Alex, Amandeep, and Christopher met over zoom to work on our Business Concept Draft. We had begun our brainstorming process prior to the meeting in past meetings and over WhatsApp. We brought two concepts into the meeting and came up with two more on the fly during our brainstorming session. 
-• We performed a SWAT analysis on our 4 concepts and voted to decide which would become our working concept. We agreed on the Musician Smart Shopper concept for its originality and potential. 
+• Alex, Amandeep, and Christopher met over zoom to work on our Business Concept Draft. We had begun our brainstorming process prior to the meeting in past meetings and over WhatsApp. We brought two concepts into the meeting and came up with two more on the fly during our brainstorming session.  
+• We performed a SWAT analysis on our 4 concepts and voted to decide which would become our working concept. We agreed on the Musician Smart Shopper concept for its originality and potential.  
 • We spent some time fleshing out what user actions and story would look like. Assignment 3 complete!
