@@ -8,3 +8,9 @@
 • Alex, Amandeep, and Christopher met over zoom to work on our Business Concept Draft. We had begun our brainstorming process prior to the meeting in past meetings and over WhatsApp. We brought two concepts into the meeting and came up with two more on the fly during our brainstorming session.  
 • We performed a SWAT analysis on our 4 concepts and voted to decide which would become our working concept. We agreed on the Musician Smart Shopper concept for its originality and potential.  
 • We spent some time fleshing out what user actions and story would look like. Assignment 3 complete!
+
+## Meeting 4: 8 Oct. 2021
+• The team met over zoom to work on our Software Requirement Specification document. 
+• We established the specs of the website we knew of so far.
+• We further developed some of our ideas and the prompts of the SRS helped us to think further about our scope and function. 
+• Chris and Alex wrote the text for our SRS and Alex made the diagram for user flow.
