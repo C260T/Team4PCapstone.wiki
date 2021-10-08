@@ -10,7 +10,7 @@
 • We spent some time fleshing out what user actions and story would look like. Assignment 3 complete!
 
 ## Meeting 4: 8 Oct. 2021
-• The team met over zoom to work on our Software Requirement Specification document. 
-• We established the specs of the website we knew of so far.
-• We further developed some of our ideas and the prompts of the SRS helped us to think further about our scope and function. 
+• The team met over zoom to work on our Software Requirement Specification document.  
+• We established the specs of the website we knew of so far.  
+• We further developed some of our ideas and the prompts of the SRS helped us to think further about our scope and function.  
 • Chris and Alex wrote the text for our SRS and Alex made the diagram for user flow.
