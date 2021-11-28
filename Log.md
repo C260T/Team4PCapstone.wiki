@@ -21,3 +21,9 @@
 • Alex is taking care of section 3, Amandeep is taking care of section 4 and Christopher is doing sections 5 and 6.
 • We talked half an hour about what we need to do for each section.
 • We hope to have all our sections ready for tomorrow night for final assembly. We've already asked for an extension that accommodates us passing it in on Monday.
+
+## Meeting 6: 28 Nov. 2021
+• Alex and Chris met at 10:20 am, Aman joined at 10:30.
+• We discussed the remaining parts of assignment 5 and that Alex and Aman should divide it between themselves.
+• Chris volunteered to tackle the question of how to hook up a database for instruments
+• We'll meet again tomorrow at 10 am
