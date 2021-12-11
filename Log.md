@@ -30,3 +30,10 @@
 * We discussed the remaining parts of assignment 5 and that Alex and Aman should divide it between themselves.
 * Chris volunteered to tackle the question of how to hook up a database for instruments
 * We'll meet again tomorrow at 10 am.
+
+## Meeting 7: 10 Dec. 2021
+* We agreed over the weekend to meet at 1pm today. 
+* We tackled the final report as a team, with each team member taking up a section. 
+* Alex added several instrument entities to the site.
+* Aman and Chris got to work on getting the site functions working properly, and Alex worked on making the site's styling more like that of the wireframes.
+* With the final report complete, we left the meeting at 3:30 to work independently.
